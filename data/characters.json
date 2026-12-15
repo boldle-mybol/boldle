@@ -1806,5 +1806,18 @@
       "position": "back",
       "attackType": "physical"
     }
+  },
+  {
+    "id": "apostle_140",
+    "name": "크레페(맛들림)",
+    "aliases": [],
+    "image": "/assets/characters/140.webp",
+    "attributes": {
+      "personality": "mad",
+      "race": "mystic",
+      "role": "supporter",
+      "position": "middle",
+      "attackType": "physical"
+    }
   }
 ]
