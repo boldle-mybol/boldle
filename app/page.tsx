@@ -309,7 +309,7 @@ export default function Home() {
           <summary className="cursor-pointer font-medium text-ink/70">
             Q1. 오늘 문제 왜 이런가요? / 데일리 문제를 선정하는 기준이 있나요?
           </summary>
-          <p className="mt-2">A. 서버에서 랜덤으로 정하는 거라 저도 답을 몰라서 푸는 게 어려워요.</p>
+          <p className="mt-2">A. 서버에서 랜덤으로 정하는 거라 저도 답을 모르고 힘겹게 풀어요.</p>
         </details>
         <details className="rounded-2xl bg-white/60 px-4 py-3 text-xs">
           <summary className="cursor-pointer font-medium text-ink/70">
