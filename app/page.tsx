@@ -307,7 +307,13 @@ export default function Home() {
       <footer className="mt-8 border-t border-ink/10 pt-4 text-center text-sm text-ink/60">
         <details className="rounded-2xl bg-white/60 px-4 py-3 text-xs">
           <summary className="cursor-pointer font-medium text-ink/70">
-            Q. 왜 5개 속성을 다 맞췄는데 정답이 아니라고 뜨나요?
+            Q1. 오늘 문제 왜 이런가요? / 데일리 문제를 선정하는 기준이 있나요?
+          </summary>
+          <p className="mt-2">A. 서버에서 랜덤으로 정하는 거라 저도 답을 모르고 힘겹게 풀어요.</p>
+        </details>
+        <details className="rounded-2xl bg-white/60 px-4 py-3 text-xs">
+          <summary className="cursor-pointer font-medium text-ink/70">
+            Q2. 왜 5개 속성을 다 맞췄는데 정답이 아니라고 뜨나요?
           </summary>
           <p className="mt-2">A. 소녀의 잘못이 아닌 데스와 에피드를 탓하는 데스와</p>
         </details>
