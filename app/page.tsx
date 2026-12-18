@@ -17,6 +17,9 @@ const ERRORS: Record<string, string> = {
   ROOM_SERVICE_UNAVAILABLE: "방 서버에 연결하지 못했어요. 잠시 후 다시 시도해 주세요.",
 };
 
+const VOTE_NOTICE_COOKIE = "boldle_guess_limit_vote_notice_dismissed";
+const VOTE_NOTICE_ENDS_AT = new Date("2026-12-20T23:00:00+09:00");
+
 export default function Home() {
   const [today, setToday] = useState<TodayInfo | null>(null);
   const [game, setGame] = useState<SavedGame | null>(null);
@@ -26,6 +29,7 @@ export default function Home() {
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState("");
   const [linkCopied, setLinkCopied] = useState(false);
+  const [showVoteNotice, setShowVoteNotice] = useState(false);
 
   const init = useCallback(async (nextMode: GameMode = mode) => {
     try {
@@ -67,11 +71,31 @@ export default function Home() {
   }, [mode]);
 
   useEffect(() => {
+    const remaining = VOTE_NOTICE_ENDS_AT.getTime() - Date.now();
+    if (remaining <= 0) return;
+
+    const dismissed = document.cookie
+      .split(";")
+      .some((cookie) => cookie.trim() === `${VOTE_NOTICE_COOKIE}=true`);
+    setShowVoteNotice(!dismissed);
+
+    const timeout = window.setTimeout(() => setShowVoteNotice(false), remaining);
+    return () => window.clearTimeout(timeout);
+  }, []);
+
+  useEffect(() => {
     init();
     const onVisible = () => document.visibilityState === "visible" && init(mode); // 자정 이후 복귀 시 새 게임
     document.addEventListener("visibilitychange", onVisible);
     return () => document.removeEventListener("visibilitychange", onVisible);
   }, [init, mode]);
+
+  const dismissVoteNotice = (remember: boolean) => {
+    if (remember) {
+      document.cookie = `${VOTE_NOTICE_COOKIE}=true; Expires=${VOTE_NOTICE_ENDS_AT.toUTCString()}; Path=/; SameSite=Lax`;
+    }
+    setShowVoteNotice(false);
+  };
 
   const switchMode = (nextMode: GameMode) => {
     if (!today || nextMode === mode) return;
@@ -225,6 +249,37 @@ export default function Home() {
 
   return (
     <main className="mx-auto max-w-md px-4 pb-16 pt-8">
+      {showVoteNotice && (
+        <aside className="mb-5 rounded-2xl border border-pink/30 bg-white p-4 shadow-sm" aria-label="투표 안내">
+          <div className="flex items-start justify-between gap-3">
+            <div>
+              <p className="font-bold text-ink">정답 맞추는 횟수 조정에 대한 투표가 진행 중이에요.</p>
+              <a
+                href="https://m.dcinside.com/board/rollthechess/4023296"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-2 inline-block text-sm font-bold text-pink underline"
+              >
+                투표 안내 보기
+              </a>
+            </div>
+            <button
+              type="button"
+              onClick={() => dismissVoteNotice(false)}
+              className="shrink-0 rounded-lg px-2 py-1 text-sm text-ink/60 hover:bg-sky"
+            >
+              닫기
+            </button>
+          </div>
+          <button
+            type="button"
+            onClick={() => dismissVoteNotice(true)}
+            className="mt-3 text-xs text-ink/60 underline hover:text-pink"
+          >
+            다시 보지 않기
+          </button>
+        </aside>
+      )}
       <header className="mb-6 text-center">
         <h1 className="font-display text-5xl text-pink">Boldle</h1>
         <p className="mt-1 text-sm text-ink/70">
