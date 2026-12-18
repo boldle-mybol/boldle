@@ -253,7 +253,7 @@ export default function Home() {
         <aside className="mb-5 rounded-2xl border border-pink/30 bg-white p-4 shadow-sm" aria-label="투표 안내">
           <div className="flex items-start justify-between gap-3">
             <div>
-              <p className="font-bold text-ink">정답 맞추는 횟수 조정에 대한 투표가 진행 중이에요.</p>
+              <p className="font-bold text-ink">정답 맞히는 횟수 조정에 대한 투표가 진행 중이에요.</p>
               <a
                 href="https://m.dcinside.com/board/rollthechess/4023296"
                 target="_blank"
