@@ -39,7 +39,7 @@ export function buildShareText(game: SavedGame, number: number, max: number, roo
       .sort((a, b) => ATTR_ORDER.indexOf(a.key) - ATTR_ORDER.indexOf(b.key))
       .map((a) => a.matched ? "✅" : "❌")
       .join("");
-    return indicators || "";
+    return indicators ? `${indicators}${g.id === game.answer?.id ? "💡" : ""}` : "";
   }).filter(Boolean).join("\n");
   const score = game.status === "won" ? `${game.guesses.length}/${max}` : `X/${max}`;
   const label = roomId ? `vs. Boldle #${roomId}` : `Boldle #${String(number).padStart(3, "0")}`;
