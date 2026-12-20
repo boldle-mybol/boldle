@@ -17,8 +17,6 @@ const ERRORS: Record<string, string> = {
   ROOM_SERVICE_UNAVAILABLE: "방 서버에 연결하지 못했어요. 잠시 후 다시 시도해 주세요.",
 };
 
-//
-
 export default function Home() {
   const [today, setToday] = useState<TodayInfo | null>(null);
   const [game, setGame] = useState<SavedGame | null>(null);
