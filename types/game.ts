@@ -26,4 +26,4 @@ export const ROOM_EXPIRY_OPTIONS = [
   { minutes: 720, label: "12시간" },
   { minutes: 1440, label: "24시간" },
 ] as const;
-export const MAX_GUESSES = 8;
+export const MAX_GUESSES = 6;
