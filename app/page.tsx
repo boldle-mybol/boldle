@@ -26,7 +26,7 @@ export default function Home() {
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState("");
   const [linkCopied, setLinkCopied] = useState(false);
-  
+
   const init = useCallback(async (nextMode: GameMode = mode) => {
     try {
       const todayResponse = await fetch("/api/game/today", { cache: "no-store" });
