@@ -323,7 +323,7 @@ export default function Home() {
         </details>
         <div className="mt-4">
           <a
-            href="https://github.com/sthellnow/boldle"
+            href="https://github.com/boldle-mybol/boldle"
             target="_blank"
             rel="noopener noreferrer"
             className="underline hover:text-pink"
