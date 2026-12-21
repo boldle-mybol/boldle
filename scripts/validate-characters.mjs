@@ -40,8 +40,8 @@ for (const [i, row] of rows.entries()) {
 }
 
 const required = read("tmp/id-migration.json").map(([, id]) => id);
-if (fs.existsSync("daily-answers.json")) {
-  required.push(...Object.values(read("daily-answers.json")));
+if (fs.existsSync("data/daily-answers.json")) {
+  required.push(...Object.values(read("data/daily-answers.json")));
 }
 if (process.argv[2]) {
   required.push(...read(process.argv[2]).map(row => row.id));

@@ -56,7 +56,7 @@ Vercel에서는 아래 환경변수를 Project Settings → Environment Variable
 
 - 한국 시간(KST) 매일 자정에 날짜가 바뀝니다.
 - 게임 #001의 시작 날짜는 `lib/date.ts`의 `START`입니다.
-- `daily-answers.json`에 정답이 기록된 날짜는 해당 캐릭터를 사용합니다. 기록되지 않은 날짜는 날짜와 `DAILY_SECRET`을 이용해 서버에서 결정적으로 선택합니다.
+- `data/daily-answers.json`에 정답이 기록된 날짜는 해당 캐릭터를 사용합니다. 기록되지 않은 날짜는 날짜와 `DAILY_SECRET`을 이용해 서버에서 결정적으로 선택합니다.
 - 브라우저는 현재 날짜의 추측 기록을 저장하며 날짜가 바뀌면 새 게임을 불러옵니다.
 
 ### 연습 모드
@@ -93,7 +93,7 @@ app/
   page.tsx             게임 화면 및 모드 전환
 components/            검색, 추측 기록, 결과, 방 생성 UI
 data/
-daily-answers.json   날짜별로 고정한 정답
+  daily-answers.json   날짜별로 고정한 정답 (팬게임 전용, Git 추적 제외)
 lib/                   정답 선택, 날짜, Redis 방 저장소, 브라우저 저장
 types/game.ts          게임 타입과 공유 상수
 scripts/               날짜별 정답 데이터 생성 도구
@@ -113,6 +113,7 @@ public/assets/icons/   속성 아이콘
 ## 데이터 수정 참고
 
 - 캐릭터 데이터는 이 프로젝트에서 직접 수정하지 않습니다. 값은 아이콘 파일명 및 `lib/labels.ts`의 코드와 일치시킵니다.
-- 과거 날짜의 정답을 바꾸지 않도록 `daily-answers.json`은 기존 항목을 수정하지 않고 뒤에 날짜를 추가합니다. `node scripts/generate-answers.mjs [일수]`는 기본 90일치의 누락된 날짜를 추가합니다.
+- 프로덕션과 개발 환경 모두 `data/daily-answers.json`을 사용합니다. 고정 정답이 있으면 서브모듈 초기화 후 빌드 전에 파일을 준비합니다. 파일이 없으면 빈 객체를 생성합니다. 공용 저장소에는 이 파일을 추가하지 않습니다.
+- 과거 날짜의 정답을 바꾸지 않도록 `data/daily-answers.json`은 기존 항목을 수정하지 않고 뒤에 날짜를 추가합니다. `node scripts/generate-answers.mjs [일수]`는 기본 90일치의 누락된 날짜를 추가합니다.
 - 아이콘은 `public/assets/icons/{속성}/{값 코드}.webp` 경로에 둡니다. 아이콘이 없어도 텍스트 값은 표시됩니다.
 - 서버 전용 비밀값은 클라이언트 코드나 응답에 넣지 않습니다. 새 API에서 정답을 게임 종료 전에 반환하지 않도록 유지합니다.

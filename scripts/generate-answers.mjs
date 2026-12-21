@@ -9,7 +9,7 @@ import { randomInt } from "node:crypto";
 
 const DAYS = Number(process.argv[2] ?? 90);
 const KEYS = ["personality", "race", "role", "position", "attackType"];
-const FILE = "daily-answers.json";
+const FILE = "data/daily-answers.json";
 const MIGRATION_FILE = "tmp/id-migration.json";
 const DAY = 86_400_000;
 
