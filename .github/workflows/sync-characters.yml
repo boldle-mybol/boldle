@@ -1,0 +1,97 @@
+name: Sync characters
+on:
+  schedule:
+    - cron: '17 19 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: sync-characters
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+env:
+  BASE: ${{ github.event.repository.default_branch }}
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    outputs:
+      base: ${{ steps.update.outputs.base }}
+      candidate: ${{ steps.update.outputs.candidate }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          submodules: true
+          persist-credentials: false
+      - id: update
+        run: |
+          old=$(git rev-parse HEAD:data)
+          git submodule update --init --remote --checkout -- data
+          new=$(git -C data rev-parse HEAD)
+          echo "$old -> $new"
+          if [[ "$old" == "$new" ]]; then exit 0; fi
+          git -C data show "$old:characters.json" > "$RUNNER_TEMP/previous.json"
+          # The build initializes the revision recorded in the index.
+          git add -- data
+          echo "base=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          echo "candidate=$new" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@v4
+        if: steps.update.outputs.candidate
+        with:
+          node-version: 22
+      - if: steps.update.outputs.candidate
+        run: |
+          node scripts/validate-characters.mjs "$RUNNER_TEMP/previous.json"
+          npm ci
+          npm test --if-present
+          npm run build
+
+  publish:
+    needs: validate
+    if: needs.validate.outputs.candidate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      NEW: ${{ needs.validate.outputs.candidate }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.validate.outputs.base }}
+          submodules: true
+      - name: Publish only the validated gitlink
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          remote=$(git ls-remote --exit-code origin "refs/heads/$BASE" | cut -f1)
+          if [[ "$remote" != "$(git rev-parse HEAD)" ]]; then
+            echo "::error::Default branch changed during validation. Run sync again."
+            exit 1
+          fi
+          protected=$(gh api "repos/$GITHUB_REPOSITORY/branches/$BASE" --jq '.protected')
+          branch="sync/characters-$NEW"
+          if [[ "$protected" == true ]]; then
+            if [[ -n "$(gh pr list --base "$BASE" --head "$branch" --json number --jq '.[].number')" ]]; then
+              echo "Already awaiting review on $branch"
+              exit 0
+            fi
+          elif [[ "$protected" != false ]]; then
+            echo "::error::Unknown branch protection status"
+            exit 1
+          fi
+          git -C data fetch origin "$NEW"
+          git -C data checkout --detach "$NEW"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit --only -m "Update characters to $NEW" -- data
+          if [[ "$protected" == false ]]; then
+            git push origin "HEAD:refs/heads/$BASE"
+          else
+            git push origin "HEAD:refs/heads/$branch"
+            gh pr create --base "$BASE" --head "$branch" --title "Update characters to $NEW" \
+              --body "Character validation and game build passed. Review before merging."
+          fi

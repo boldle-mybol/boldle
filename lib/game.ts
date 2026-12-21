@@ -34,7 +34,7 @@ export function answerFor(date: string): Character {
   if (id) {
     const c = getById(id);
     if (c) return c;
-    console.warn(`daily-answers.json: ${date} 의 "${id}" 는 유효한 캐릭터가 아닙니다. 해시 선정으로 대체합니다.`);
+    console.warn(`data/daily-answers.json: ${date} 의 "${id}" 는 유효한 캐릭터가 아닙니다. 해시 선정으로 대체합니다.`);
   }
   return resolve(date, 2);
 }

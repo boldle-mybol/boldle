@@ -5,7 +5,9 @@
   "scripts": {
     "dev": "next dev",
     "build": "node scripts/ensure-daily-answers.mjs && next build",
-    "start": "next start"
+    "start": "next start",
+    "prebuild": "node scripts/validate-characters.mjs",
+    "predev": "node scripts/validate-characters.mjs && node scripts/ensure-daily-answers.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

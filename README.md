@@ -11,7 +11,7 @@
 - vs. Boldle 방을 사용할 경우 Upstash Redis REST API 계정
 
 ```bash
-git clone https://github.com/sthellnow/boldle.git
+git clone --recurse-submodules https://github.com/sthellnow/boldle.git
 cd boldle
 npm ci
 cp .env.example .env.local
@@ -93,17 +93,27 @@ app/
   page.tsx             게임 화면 및 모드 전환
 components/            검색, 추측 기록, 결과, 방 생성 UI
 data/
-  characters.json      캐릭터와 속성 데이터
-  daily-answers.json   날짜별로 고정한 정답
+  daily-answers.json   날짜별로 고정한 정답 (팬게임 전용, Git 추적 제외)
 lib/                   정답 선택, 날짜, Redis 방 저장소, 브라우저 저장
 types/game.ts          게임 타입과 공유 상수
 scripts/               날짜별 정답 데이터 생성 도구
 public/assets/icons/   속성 아이콘
 ```
 
+## 사도 데이터 동기화
+
+[공용 저장소](https://github.com/boldle-mybol/trickcal-kr-apostles)의 main을 추적합니다. 개발 서버와 빌드는 Git 인덱스에 기록된 버전을 초기화하고 검증합니다. Git 메타데이터가 없는 빌드 환경에서는 서브모듈이 포함된 소스가 필요합니다. 게임 실행 중에는 원격 데이터를 요청하지 않습니다.
+
+워크플로가 기본 브랜치에 반영되면 매일 한국 시간 04시 17분에 실행됩니다. 즉시 확인하려면 GitHub **Actions → Sync characters → Run workflow**에서 기본 브랜치를 선택합니다. 변경이 없으면 검증 빌드와 쓰기 작업을 생략합니다. 변경 시 이전 버전의 전체 ID, 마이그레이션 대상과 빌드 환경에 있는 고정 정답을 검사합니다. Git에서 제외된 로컬 정답 파일은 원격 CI에서 검사할 수 없습니다.
+
+검증은 읽기 전용입니다. 성공 후 별도 작업이 서브모듈 참조만 커밋합니다. 기본 브랜치가 보호되면 PR을 열고 기존 검토 절차를 따릅니다. 저장소 설정에서 Actions의 PR 생성이 허용돼야 합니다. 보호되지 않은 경우 기본 브랜치에 일반 푸시합니다. 충돌 시 로그를 확인하고 최신 기본 브랜치에서 다시 실행합니다.
+
+기존 Vercel Git 연동이 활성화된 경우 운영 브랜치 반영 후 해당 커밋의 배포를 확인합니다. 별도 push 워크플로에 의존하지 않습니다. 자동 연동이 없다면 최신 커밋에서 `npm ci && npm run build` 후 기존 Vercel 프로젝트에 수동 배포합니다.
+
 ## 데이터 수정 참고
 
-- 새 캐릭터는 필수 속성 다섯 개를 모두 채워 `data/characters.json`에 추가합니다. 값은 아이콘 파일명 및 `lib/labels.ts`의 코드와 일치시킵니다.
+- 캐릭터 데이터는 이 프로젝트에서 직접 수정하지 않습니다. 값은 아이콘 파일명 및 `lib/labels.ts`의 코드와 일치시킵니다.
+- 프로덕션과 개발 환경 모두 `data/daily-answers.json`을 사용합니다. 고정 정답이 있으면 서브모듈 초기화 후 빌드 전에 파일을 준비합니다. 파일이 없으면 빈 객체를 생성합니다. 공용 저장소에는 이 파일을 추가하지 않습니다.
 - 과거 날짜의 정답을 바꾸지 않도록 `data/daily-answers.json`은 기존 항목을 수정하지 않고 뒤에 날짜를 추가합니다. `node scripts/generate-answers.mjs [일수]`는 기본 90일치의 누락된 날짜를 추가합니다.
 - 아이콘은 `public/assets/icons/{속성}/{값 코드}.webp` 경로에 둡니다. 아이콘이 없어도 텍스트 값은 표시됩니다.
 - 서버 전용 비밀값은 클라이언트 코드나 응답에 넣지 않습니다. 새 API에서 정답을 게임 종료 전에 반환하지 않도록 유지합니다.

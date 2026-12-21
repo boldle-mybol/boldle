@@ -1,0 +1,5 @@
+[submodule "data/characters"]
+	path = data
+	url = https://github.com/boldle-mybol/trickcal-kr-apostles.git
+	branch = main
+	ignore = untracked
