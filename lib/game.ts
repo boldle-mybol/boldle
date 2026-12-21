@@ -1,6 +1,6 @@
 import "server-only";
 import { createHash, createHmac, timingSafeEqual } from "crypto";
-import dailyRaw from "@/data/daily-answers.json";
+import dailyRaw from "@/daily-answers.json";
 import { characters, getById, type Character } from "./characters";
 import { prevDate } from "./date";
 import { ATTR_ORDER, type Answer, type AttrResult, type Attributes } from "@/types/game";
@@ -24,7 +24,7 @@ function resolve(date: string, depth: number): Character {
   if (depth > 0 && n > 1 && characters[i].id === resolve(prevDate(date), depth - 1).id) i = (i + 1) % n;
   return characters[i];
 }
-// data/daily-answers.json: { "YYYY-MM-DD": "characterId" } — 여기에 있는 날짜는 항상 이 값을 사용한다.
+// daily-answers.json: { "YYYY-MM-DD": "characterId" } — 여기에 있는 날짜는 항상 이 값을 사용한다.
 // 캐릭터를 추가/삭제해도 기록된 날짜의 정답은 바뀌지 않는다. 기록이 없는 날짜만 해시로 계산한다.
 const pinned = dailyRaw as Record<string, string>;
 
