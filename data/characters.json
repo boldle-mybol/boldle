@@ -1,9 +1,8 @@
 [
   {
-    "id": "apostle_001",
+    "id": "gabia",
     "name": "가비아",
     "aliases": [],
-    "image": "/assets/characters/001.webp",
     "attributes": {
       "personality": "innocent",
       "race": "elemental",
@@ -13,10 +12,9 @@
     }
   },
   {
-    "id": "apostle_002",
+    "id": "guin",
     "name": "그윈",
     "aliases": [],
-    "image": "/assets/characters/002.webp",
     "attributes": {
       "personality": "composed",
       "race": "werebeast",
@@ -26,10 +24,9 @@
     }
   },
   {
-    "id": "apostle_003",
+    "id": "naia",
     "name": "나이아",
     "aliases": [],
-    "image": "/assets/characters/003.webp",
     "attributes": {
       "personality": "innocent",
       "race": "elemental",
@@ -39,10 +36,9 @@
     }
   },
   {
-    "id": "apostle_004",
+    "id": "ner",
     "name": "네르",
     "aliases": [],
-    "image": "/assets/characters/004.webp",
     "attributes": {
       "personality": "mad",
       "race": "sprite",
@@ -52,10 +48,9 @@
     }
   },
   {
-    "id": "apostle_005",
+    "id": "ner_rage",
     "name": "네르(빡침)",
     "aliases": [],
-    "image": "/assets/characters/005.webp",
     "attributes": {
       "personality": "vivacious",
       "race": "sprite",
@@ -65,10 +60,9 @@
     }
   },
   {
-    "id": "apostle_006",
+    "id": "neti",
     "name": "네티",
     "aliases": [],
-    "image": "/assets/characters/006.webp",
     "attributes": {
       "personality": "mad",
       "race": "dragon",
@@ -78,10 +72,9 @@
     }
   },
   {
-    "id": "apostle_007",
+    "id": "nicole",
     "name": "니콜",
     "aliases": [],
-    "image": "/assets/characters/007.webp",
     "attributes": {
       "personality": "composed",
       "race": "elemental",
@@ -91,10 +84,9 @@
     }
   },
   {
-    "id": "apostle_008",
+    "id": "daya",
     "name": "다야",
     "aliases": [],
-    "image": "/assets/characters/008.webp",
     "attributes": {
       "personality": "innocent",
       "race": "dragon",
@@ -104,10 +96,9 @@
     }
   },
   {
-    "id": "apostle_009",
+    "id": "daya_pureshine",
     "name": "다야(퓨어샤인)",
     "aliases": [],
-    "image": "/assets/characters/009.webp",
     "attributes": {
       "personality": "mad",
       "race": "dragon",
@@ -117,10 +108,9 @@
     }
   },
   {
-    "id": "apostle_010",
+    "id": "delia",
     "name": "델리아",
     "aliases": [],
-    "image": "/assets/characters/010.webp",
     "attributes": {
       "personality": "innocent",
       "race": "werebeast",
@@ -131,10 +121,9 @@
   },
   
   {
-    "id": "apostle_011",
+    "id": "diana",
     "name": "디아나",
     "aliases": [],
-    "image": "/assets/characters/011.webp",
     "attributes": {
       "personality": "mad",
       "race": "werebeast",
@@ -144,10 +133,9 @@
     }
   },
   {
-    "id": "apostle_012",
+    "id": "diana_yester",
     "name": "디아나(왕년)",
     "aliases": [],
-    "image": "/assets/characters/012.webp",
     "attributes": {
       "personality": "composed",
       "race": "werebeast",
@@ -157,10 +145,9 @@
     }
   },
   {
-    "id": "apostle_013",
+    "id": "laika",
     "name": "라이카",
     "aliases": [],
-    "image": "/assets/characters/013.webp",
     "attributes": {
       "personality": "innocent",
       "race": "elemental",
@@ -170,10 +157,9 @@
     }
   },
   {
-    "id": "apostle_014",
+    "id": "ran",
     "name": "란",
     "aliases": [],
-    "image": "/assets/characters/014.webp",
     "attributes": {
       "personality": "innocent",
       "race": "werebeast",
@@ -183,10 +169,9 @@
     }
   },
   {
-    "id": "apostle_015",
+    "id": "levi",
     "name": "레비",
     "aliases": [],
-    "image": "/assets/characters/015.webp",
     "attributes": {
       "personality": "depressed",
       "race": "witch",
@@ -196,10 +181,9 @@
     }
   },
   {
-    "id": "apostle_016",
+    "id": "levi_graduate",
     "name": "레비(졸업)",
     "aliases": [],
-    "image": "/assets/characters/016.webp",
     "attributes": {
       "personality": "vivacious",
       "race": "witch",
@@ -209,10 +193,9 @@
     }
   },
   {
-    "id": "apostle_017",
+    "id": "rohne",
     "name": "로네",
     "aliases": [],
-    "image": "/assets/characters/017.webp",
     "attributes": {
       "personality": "innocent",
       "race": "elf",
@@ -222,10 +205,9 @@
     }
   },
   {
-    "id": "apostle_018",
+    "id": "rohne_mayor",
     "name": "로네(시장)",
     "aliases": [],
-    "image": "/assets/characters/018.webp",
     "attributes": {
       "personality": "depressed",
       "race": "elf",
@@ -235,10 +217,9 @@
     }
   },
   {
-    "id": "apostle_019",
+    "id": "ronnie",
     "name": "로니",
     "aliases": [],
-    "image": "/assets/characters/019.webp",
     "attributes": {
       "personality": "mad",
       "race": "sprite",
@@ -248,10 +229,9 @@
     }
   },
   {
-    "id": "apostle_020",
+    "id": "rollett",
     "name": "롤렛",
     "aliases": [],
-    "image": "/assets/characters/020.webp",
     "attributes": {
       "personality": "mad",
       "race": "witch",
@@ -261,10 +241,9 @@
     }
   },
   {
-    "id": "apostle_021",
+    "id": "rudd",
     "name": "루드",
     "aliases": [],
-    "image": "/assets/characters/021.webp",
     "attributes": {
       "personality": "vivacious",
       "race": "dragon",
@@ -274,10 +253,9 @@
     }
   },
   {
-    "id": "apostle_022",
+    "id": "rufo",
     "name": "루포",
     "aliases": [],
-    "image": "/assets/characters/022.webp",
     "attributes": {
       "personality": "vivacious",
       "race": "werebeast",
@@ -287,10 +265,9 @@
     }
   },
   {
-    "id": "apostle_023",
+    "id": "renewa",
     "name": "리뉴아",
     "aliases": [],
-    "image": "/assets/characters/023.webp",
     "attributes": {
       "personality": "mad",
       "race": "elf",
@@ -300,10 +277,9 @@
     }
   },
   {
-    "id": "apostle_024",
+    "id": "risty",
     "name": "리스티",
     "aliases": [],
-    "image": "/assets/characters/024.webp",
     "attributes": {
       "personality": "depressed",
       "race": "elf",
@@ -313,10 +289,9 @@
     }
   },
   {
-    "id": "apostle_025",
+    "id": "lion",
     "name": "리온",
     "aliases": [],
-    "image": "/assets/characters/025.webp",
     "attributes": {
       "personality": "depressed",
       "race": "werebeast",
@@ -326,10 +301,9 @@
     }
   },
   {
-    "id": "apostle_026",
+    "id": "leets",
     "name": "리츠",
     "aliases": [],
-    "image": "/assets/characters/026.webp",
     "attributes": {
       "personality": "mad",
       "race": "dragon",
@@ -339,10 +313,9 @@
     }
   },
   {
-    "id": "apostle_027",
+    "id": "ricota",
     "name": "리코타",
     "aliases": [],
-    "image": "/assets/characters/027.webp",
     "attributes": {
       "personality": "composed",
       "race": "sprite",
@@ -352,10 +325,9 @@
     }
   },
   {
-    "id": "apostle_028",
+    "id": "rim",
     "name": "림",
     "aliases": [],
-    "image": "/assets/characters/028.webp",
     "attributes": {
       "personality": "depressed",
       "race": "phantom",
@@ -365,10 +337,9 @@
     }
   },
   {
-    "id": "apostle_029",
+    "id": "rim_chaos",
     "name": "림(혼돈)",
     "aliases": [],
-    "image": "/assets/characters/029.webp",
     "attributes": {
       "personality": "mad",
       "race": "phantom",
@@ -378,10 +349,9 @@
     }
   },
   {
-    "id": "apostle_030",
+    "id": "mago",
     "name": "마고",
     "aliases": [],
-    "image": "/assets/characters/030.webp",
     "attributes": {
       "personality": "innocent",
       "race": "werebeast",
@@ -391,10 +361,9 @@
     }
   },
   {
-    "id": "apostle_031",
+    "id": "mayo",
     "name": "마요",
     "aliases": [],
-    "image": "/assets/characters/031.webp",
     "attributes": {
       "personality": "mad",
       "race": "sprite",
@@ -404,10 +373,9 @@
     }
   },
   {
-    "id": "apostle_032",
+    "id": "mayo_cool",
     "name": "마요(멋짐)",
     "aliases": [],
-    "image": "/assets/characters/032.webp",
     "attributes": {
       "personality": "innocent",
       "race": "sprite",
@@ -417,10 +385,9 @@
     }
   },
   {
-    "id": "apostle_033",
+    "id": "makasha",
     "name": "마카샤",
     "aliases": [],
-    "image": "/assets/characters/033.webp",
     "attributes": {
       "personality": "vivacious",
       "race": "witch",
@@ -430,10 +397,9 @@
     }
   },
   {
-    "id": "apostle_034",
+    "id": "meluna",
     "name": "멜루나",
     "aliases": [],
-    "image": "/assets/characters/034.webp",
     "attributes": {
       "personality": "composed",
       "race": "elemental",
@@ -443,10 +409,9 @@
     }
   },
   {
-    "id": "apostle_035",
+    "id": "momo",
     "name": "모모",
     "aliases": [],
-    "image": "/assets/characters/035.webp",
     "attributes": {
       "personality": "vivacious",
       "race": "werebeast",
@@ -456,10 +421,9 @@
     }
   },
   {
-    "id": "apostle_036",
+    "id": "mute",
     "name": "뮤트",
     "aliases": [],
-    "image": "/assets/characters/036.webp",
     "attributes": {
       "personality": "innocent",
       "race": "elemental",
@@ -469,10 +433,9 @@
     }
   },
   {
-    "id": "apostle_037",
+    "id": "miro",
     "name": "미로",
     "aliases": [],
-    "image": "/assets/characters/037.webp",
     "attributes": {
       "personality": "vivacious",
       "race": "elemental",
@@ -482,10 +445,9 @@
     }
   },
   {
-    "id": "apostle_038",
+    "id": "barong",
     "name": "바롱",
     "aliases": [],
-    "image": "/assets/characters/038.webp",
     "attributes": {
       "personality": "composed",
       "race": "phantom",
@@ -495,10 +457,9 @@
     }
   },
   {
-    "id": "apostle_039",
+    "id": "butter",
     "name": "버터",
     "aliases": [],
-    "image": "/assets/characters/039.webp",
     "attributes": {
       "personality": "vivacious",
       "race": "werebeast",
@@ -508,10 +469,9 @@
     }
   },
   {
-    "id": "apostle_040",
+    "id": "beni",
     "name": "베니",
     "aliases": [],
-    "image": "/assets/characters/040.webp",
     "attributes": {
       "personality": "vivacious",
       "race": "werebeast",
@@ -521,10 +481,9 @@
     }
   },
   {
-    "id": "apostle_041",
+    "id": "beni_beni",
     "name": "베니(베니)",
     "aliases": [],
-    "image": "/assets/characters/041.webp",
     "attributes": {
       "personality": "composed",
       "race": "werebeast",
@@ -534,10 +493,9 @@
     }
   },
   {
-    "id": "apostle_042",
+    "id": "vela",
     "name": "벨라",
     "aliases": [],
-    "image": "/assets/characters/042.webp",
     "attributes": {
       "personality": "vivacious",
       "race": "phantom",
@@ -547,10 +505,9 @@
     }
   },
   {
-    "id": "apostle_043",
+    "id": "belita",
     "name": "벨리타",
     "aliases": [],
-    "image": "/assets/characters/043.webp",
     "attributes": {
       "personality": "mad",
       "race": "witch",
@@ -560,10 +517,9 @@
     }
   },
   {
-    "id": "apostle_044",
+    "id": "velvet",
     "name": "벨벳",
     "aliases": [],
-    "image": "/assets/characters/044.webp",
     "attributes": {
       "personality": "composed",
       "race": "witch",
@@ -573,10 +529,9 @@
     }
   },
   {
-    "id": "apostle_045",
+    "id": "blanchet",
     "name": "블랑셰",
     "aliases": [],
-    "image": "/assets/characters/045.webp",
     "attributes": {
       "personality": "depressed",
       "race": "elemental",
@@ -586,10 +541,9 @@
     }
   },
   {
-    "id": "apostle_046",
+    "id": "vivi",
     "name": "비비",
     "aliases": [],
-    "image": "/assets/characters/046.webp",
     "attributes": {
       "personality": "innocent",
       "race": "dragon",
@@ -599,10 +553,9 @@
     }
   },
   {
-    "id": "apostle_047",
+    "id": "vivi_divine",
     "name": "비비(신성)",
     "aliases": [],
-    "image": "/assets/characters/047.webp",
     "attributes": {
       "personality": "resonance",
       "race": "mystic",
@@ -612,10 +565,9 @@
     }
   },
   {
-    "id": "apostle_048",
+    "id": "shasha",
     "name": "샤샤",
     "aliases": [],
-    "image": "/assets/characters/048.webp",
     "attributes": {
       "personality": "depressed",
       "race": "sprite",
@@ -625,10 +577,9 @@
     }
   },
   {
-    "id": "apostle_049",
+    "id": "selene",
     "name": "셀리네",
     "aliases": [],
-    "image": "/assets/characters/049.webp",
     "attributes": {
       "personality": "vivacious",
       "race": "phantom",
@@ -638,10 +589,9 @@
     }
   },
   {
-    "id": "apostle_050",
+    "id": "sherum",
     "name": "셰럼",
     "aliases": [],
-    "image": "/assets/characters/050.webp",
     "attributes": {
       "personality": "innocent",
       "race": "witch",
@@ -651,10 +601,9 @@
     }
   },
   {
-    "id": "apostle_051",
+    "id": "shady",
     "name": "셰이디",
     "aliases": [],
-    "image": "/assets/characters/051.webp",
     "attributes": {
       "personality": "mad",
       "race": "phantom",
@@ -664,10 +613,9 @@
     }
   },
   {
-    "id": "apostle_052",
+    "id": "shady_twisted",
     "name": "셰이디(역전)",
     "aliases": [],
-    "image": "/assets/characters/052.webp",
     "attributes": {
       "personality": "vivacious",
       "race": "phantom",
@@ -677,10 +625,9 @@
     }
   },
   {
-    "id": "apostle_053",
+    "id": "shuro",
     "name": "슈로",
     "aliases": [],
-    "image": "/assets/characters/053.webp",
     "attributes": {
       "personality": "vivacious",
       "race": "werebeast",
@@ -690,10 +637,9 @@
     }
   },
   {
-    "id": "apostle_054",
+    "id": "shoupan",
     "name": "슈팡",
     "aliases": [],
-    "image": "/assets/characters/054.webp",
     "attributes": {
       "personality": "vivacious",
       "race": "sprite",
@@ -703,10 +649,9 @@
     }
   },
   {
-    "id": "apostle_055",
+    "id": "snorky",
     "name": "스노키",
     "aliases": [],
-    "image": "/assets/characters/055.webp",
     "attributes": {
       "personality": "depressed",
       "race": "witch",
@@ -716,10 +661,9 @@
     }
   },
   {
-    "id": "apostle_056",
+    "id": "skea",
     "name": "스키아",
     "aliases": [],
-    "image": "/assets/characters/056.webp",
     "attributes": {
       "personality": "mad",
       "race": "sprite",
@@ -729,10 +673,9 @@
     }
   },
   {
-    "id": "apostle_057",
+    "id": "sparrot",
     "name": "스패럿",
     "aliases": [],
-    "image": "/assets/characters/057.webp",
     "attributes": {
       "personality": "innocent",
       "race": "werebeast",
@@ -742,10 +685,9 @@
     }
   },
   {
-    "id": "apostle_058",
+    "id": "speaki",
     "name": "스피키",
     "aliases": [],
-    "image": "/assets/characters/058.webp",
     "attributes": {
       "personality": "innocent",
       "race": "phantom",
@@ -755,10 +697,9 @@
     }
   },
   {
-    "id": "apostle_059",
+    "id": "speaki_maid",
     "name": "스피키(메이드)",
     "aliases": [],
-    "image": "/assets/characters/059.webp",
     "attributes": {
       "personality": "vivacious",
       "race": "phantom",
@@ -768,10 +709,9 @@
     }
   },
   {
-    "id": "apostle_060",
+    "id": "sist",
     "name": "시스트",
     "aliases": [],
-    "image": "/assets/characters/060.webp",
     "attributes": {
       "personality": "mad",
       "race": "dragon",
@@ -781,10 +721,9 @@
     }
   },
   {
-    "id": "apostle_061",
+    "id": "xion",
     "name": "시온 더 다크불릿",
     "aliases": [],
-    "image": "/assets/characters/061.webp",
     "attributes": {
       "personality": "depressed",
       "race": "phantom",
@@ -794,10 +733,9 @@
     }
   },
   {
-    "id": "apostle_062",
+    "id": "scizor",
     "name": "시저",
     "aliases": [],
-    "image": "/assets/characters/062.webp",
     "attributes": {
       "personality": "composed",
       "race": "elemental",
@@ -807,10 +745,9 @@
     }
   },
   {
-    "id": "apostle_063",
+    "id": "sylla",
     "name": "실라",
     "aliases": [],
-    "image": "/assets/characters/063.webp",
     "attributes": {
       "personality": "composed",
       "race": "elemental",
@@ -820,10 +757,9 @@
     }
   },
   {
-    "id": "apostle_064",
+    "id": "silvia",
     "name": "실비아",
     "aliases": [],
-    "image": "/assets/characters/064.webp",
     "attributes": {
       "personality": "mad",
       "race": "dragon",
@@ -833,10 +769,9 @@
     }
   },
   {
-    "id": "apostle_065",
+    "id": "silphir",
     "name": "실피르",
     "aliases": [],
-    "image": "/assets/characters/065.webp",
     "attributes": {
       "personality": "depressed",
       "race": "dragon",
@@ -846,10 +781,9 @@
     }
   },
   {
-    "id": "apostle_066",
+    "id": "arnet",
     "name": "아네트",
     "aliases": [],
-    "image": "/assets/characters/066.webp",
     "attributes": {
       "personality": "mad",
       "race": "dragon",
@@ -859,10 +793,9 @@
     }
   },
   {
-    "id": "apostle_067",
+    "id": "aragnia",
     "name": "아라그니아",
     "aliases": [],
-    "image": "/assets/characters/067.webp",
     "attributes": {
       "personality": "composed",
       "race": "dragon",
@@ -872,10 +805,9 @@
     }
   },
   {
-    "id": "apostle_068",
+    "id": "arco",
     "name": "아르코",
     "aliases": [],
-    "image": "/assets/characters/068.webp",
     "attributes": {
       "personality": "vivacious",
       "race": "elemental",
@@ -885,10 +817,9 @@
     }
   },
   {
-    "id": "apostle_069",
+    "id": "ameila",
     "name": "아멜리아",
     "aliases": [],
-    "image": "/assets/characters/069.webp",
     "attributes": {
       "personality": "composed",
       "race": "elf",
@@ -898,10 +829,9 @@
     }
   },
   {
-    "id": "apostle_070",
+    "id": "amelia_r41",
     "name": "아멜리아(R41)",
     "aliases": [],
-    "image": "/assets/characters/070.webp",
     "attributes": {
       "personality": "depressed",
       "race": "elf",
@@ -911,10 +841,9 @@
     }
   },
   {
-    "id": "apostle_071",
+    "id": "asana",
     "name": "아사나",
     "aliases": [],
-    "image": "/assets/characters/071.webp",
     "attributes": {
       "personality": "depressed",
       "race": "witch",
@@ -924,10 +853,9 @@
     }
   },
   {
-    "id": "apostle_072",
+    "id": "aya",
     "name": "아야",
     "aliases": [],
-    "image": "/assets/characters/072.webp",
     "attributes": {
       "personality": "composed",
       "race": "witch",
@@ -937,10 +865,9 @@
     }
   },
   {
-    "id": "apostle_073",
+    "id": "eisia",
     "name": "아이시아",
     "aliases": [],
-    "image": "/assets/characters/073.webp",
     "attributes": {
       "personality": "composed",
       "race": "elf",
@@ -950,10 +877,9 @@
     }
   },
   {
-    "id": "apostle_074",
+    "id": "ayla",
     "name": "아일라",
     "aliases": [],
-    "image": "/assets/characters/074.webp",
     "attributes": {
       "personality": "innocent",
       "race": "elemental",
@@ -963,10 +889,9 @@
     }
   },
   {
-    "id": "apostle_075",
+    "id": "alice",
     "name": "앨리스",
     "aliases": [],
-    "image": "/assets/characters/075.webp",
     "attributes": {
       "personality": "mad",
       "race": "phantom",
@@ -976,10 +901,9 @@
     }
   },
   {
-    "id": "apostle_076",
+    "id": "erpin",
     "name": "에르핀",
     "aliases": [],
-    "image": "/assets/characters/076.webp",
     "attributes": {
       "personality": "innocent",
       "race": "sprite",
@@ -989,10 +913,9 @@
     }
   },
   {
-    "id": "apostle_077",
+    "id": "erpin_royale",
     "name": "에르핀(왕도)",
     "aliases": [],
-    "image": "/assets/characters/077.webp",
     "attributes": {
       "personality": "innocent",
       "race": "sprite",
@@ -1002,10 +925,9 @@
     }
   },
   {
-    "id": "apostle_078",
+    "id": "ashur",
     "name": "에슈르",
     "aliases": [],
-    "image": "/assets/characters/078.webp",
     "attributes": {
       "personality": "depressed",
       "race": "sprite",
@@ -1015,10 +937,9 @@
     }
   },
   {
-    "id": "apostle_079",
+    "id": "ashur_magi",
     "name": "에슈르(마도)",
     "aliases": [],
-    "image": "/assets/characters/079.webp",
     "attributes": {
       "personality": "vivacious",
       "race": "sprite",
@@ -1028,10 +949,9 @@
     }
   },
   {
-    "id": "apostle_080",
+    "id": "epica",
     "name": "에피카",
     "aliases": [],
-    "image": "/assets/characters/080.webp",
     "attributes": {
       "personality": "vivacious",
       "race": "werebeast",
@@ -1041,10 +961,9 @@
     }
   },
   {
-    "id": "apostle_081",
+    "id": "elena",
     "name": "엘레나",
     "aliases": [],
-    "image": "/assets/characters/081.webp",
     "attributes": {
       "personality": "composed",
       "race": "elf",
@@ -1054,10 +973,9 @@
     }
   },
   {
-    "id": "apostle_082",
+    "id": "aurora",
     "name": "오로라",
     "aliases": [],
-    "image": "/assets/characters/082.webp",
     "attributes": {
       "personality": "depressed",
       "race": "elemental",
@@ -1067,10 +985,9 @@
     }
   },
   {
-    "id": "apostle_083",
+    "id": "orr",
     "name": "오르",
     "aliases": [],
-    "image": "/assets/characters/083.webp",
     "attributes": {
       "personality": "depressed",
       "race": "elf",
@@ -1080,10 +997,9 @@
     }
   },
   {
-    "id": "apostle_084",
+    "id": "opal",
     "name": "오팔",
     "aliases": [],
-    "image": "/assets/characters/084.webp",
     "attributes": {
       "personality": "innocent",
       "race": "dragon",
@@ -1093,10 +1009,9 @@
     }
   },
   {
-    "id": "apostle_085",
+    "id": "yomi",
     "name": "요미",
     "aliases": [],
-    "image": "/assets/characters/085.webp",
     "attributes": {
       "personality": "depressed",
       "race": "mystic",
@@ -1106,10 +1021,9 @@
     }
   },
   {
-    "id": "apostle_086",
+    "id": "uros",
     "name": "우로스",
     "aliases": [],
-    "image": "/assets/characters/086.webp",
     "attributes": {
       "personality": "resonance",
       "race": "werebeast",
@@ -1119,10 +1033,9 @@
     }
   },
   {
-    "id": "apostle_087",
+    "id": "ui",
     "name": "우이",
     "aliases": [],
-    "image": "/assets/characters/087.webp",
     "attributes": {
       "personality": "vivacious",
       "race": "elemental",
@@ -1132,10 +1045,9 @@
     }
   },
   {
-    "id": "apostle_088",
+    "id": "ui_memory",
     "name": "우이(기억)",
     "aliases": [],
-    "image": "/assets/characters/088.webp",
     "attributes": {
       "personality": "composed",
       "race": "elemental",
@@ -1145,10 +1057,9 @@
     }
   },
   {
-    "id": "apostle_089",
+    "id": "ed",
     "name": "이드",
     "aliases": [],
-    "image": "/assets/characters/089.webp",
     "attributes": {
       "personality": "composed",
       "race": "elf",
@@ -1158,10 +1069,9 @@
     }
   },
   {
-    "id": "apostle_090",
+    "id": "ed_rehab",
     "name": "이드(재활)",
     "aliases": [],
-    "image": "/assets/characters/090.webp",
     "attributes": {
       "personality": "innocent",
       "race": "elf",
@@ -1171,10 +1081,9 @@
     }
   },
   {
-    "id": "apostle_091",
+    "id": "ifrit",
     "name": "이프리트",
     "aliases": [],
-    "image": "/assets/characters/091.webp",
     "attributes": {
       "personality": "mad",
       "race": "elemental",
@@ -1184,10 +1093,9 @@
     }
   },
   {
-    "id": "apostle_092",
+    "id": "inkle",
     "name": "잉클",
     "aliases": [],
-    "image": "/assets/characters/092.webp",
     "attributes": {
       "personality": "composed",
       "race": "elemental",
@@ -1197,10 +1105,9 @@
     }
   },
   {
-    "id": "apostle_093",
+    "id": "jade",
     "name": "제이드",
     "aliases": [],
-    "image": "/assets/characters/093.webp",
     "attributes": {
       "personality": "composed",
       "race": "dragon",
@@ -1210,10 +1117,9 @@
     }
   },
   {
-    "id": "apostle_094",
+    "id": "joanne",
     "name": "죠안",
     "aliases": [],
-    "image": "/assets/characters/094.webp",
     "attributes": {
       "personality": "depressed",
       "race": "sprite",
@@ -1223,10 +1129,9 @@
     }
   },
   {
-    "id": "apostle_095",
+    "id": "canna",
     "name": "칸나",
     "aliases": [],
-    "image": "/assets/characters/095.webp",
     "attributes": {
       "personality": "vivacious",
       "race": "elf",
@@ -1236,10 +1141,9 @@
     }
   },
   {
-    "id": "apostle_096",
+    "id": "kathy",
     "name": "캐시",
     "aliases": [],
-    "image": "/assets/characters/096.webp",
     "attributes": {
       "personality": "innocent",
       "race": "elf",
@@ -1249,10 +1153,9 @@
     }
   },
   {
-    "id": "apostle_097",
+    "id": "kyarot",
     "name": "캬롯",
     "aliases": [],
-    "image": "/assets/characters/097.webp",
     "attributes": {
       "personality": "innocent",
       "race": "sprite",
@@ -1262,10 +1165,9 @@
     }
   },
   {
-    "id": "apostle_098",
+    "id": "kommy",
     "name": "코미",
     "aliases": [],
-    "image": "/assets/characters/098.webp",
     "attributes": {
       "personality": "depressed",
       "race": "werebeast",
@@ -1275,10 +1177,9 @@
     }
   },
   {
-    "id": "apostle_099",
+    "id": "kommy_swimsuit",
     "name": "코미(수영복)",
     "aliases": [],
-    "image": "/assets/characters/099.webp",
     "attributes": {
       "personality": "composed",
       "race": "werebeast",
@@ -1288,10 +1189,9 @@
     }
   },
   {
-    "id": "apostle_100",
+    "id": "coffe",
     "name": "코페",
     "aliases": [],
-    "image": "/assets/characters/100.webp",
     "attributes": {
       "personality": "composed",
       "race": "elemental",
@@ -1301,10 +1201,9 @@
     }
   },
   {
-    "id": "apostle_101",
+    "id": "chloe",
     "name": "클로에",
     "aliases": [],
-    "image": "/assets/characters/101.webp",
     "attributes": {
       "personality": "mad",
       "race": "sprite",
@@ -1314,10 +1213,9 @@
     }
   },
   {
-    "id": "apostle_102",
+    "id": "kidian",
     "name": "키디언",
     "aliases": [],
-    "image": "/assets/characters/102.webp",
     "attributes": {
       "personality": "depressed",
       "race": "dragon",
@@ -1327,10 +1225,9 @@
     }
   },
   {
-    "id": "apostle_103",
+    "id": "kishya",
     "name": "키샤",
     "aliases": [],
-    "image": "/assets/characters/103.webp",
     "attributes": {
       "personality": "depressed",
       "race": "phantom",
@@ -1340,10 +1237,9 @@
     }
   },
   {
-    "id": "apostle_104",
+    "id": "tig",
     "name": "티그",
     "aliases": [],
-    "image": "/assets/characters/104.webp",
     "attributes": {
       "personality": "vivacious",
       "race": "werebeast",
@@ -1353,10 +1249,9 @@
     }
   },
   {
-    "id": "apostle_105",
+    "id": "tig_hero",
     "name": "티그(영웅)",
     "aliases": [],
-    "image": "/assets/characters/105.webp",
     "attributes": {
       "personality": "mad",
       "race": "werebeast",
@@ -1366,10 +1261,9 @@
     }
   },
   {
-    "id": "apostle_106",
+    "id": "posher",
     "name": "포셔",
     "aliases": [],
-    "image": "/assets/characters/106.webp",
     "attributes": {
       "personality": "depressed",
       "race": "witch",
@@ -1379,10 +1273,9 @@
     }
   },
   {
-    "id": "apostle_107",
+    "id": "polan",
     "name": "폴랑",
     "aliases": [],
-    "image": "/assets/characters/107.webp",
     "attributes": {
       "personality": "mad",
       "race": "sprite",
@@ -1392,10 +1285,9 @@
     }
   },
   {
-    "id": "apostle_108",
+    "id": "fricle",
     "name": "프리클",
     "aliases": [],
-    "image": "/assets/characters/108.webp",
     "attributes": {
       "personality": "composed",
       "race": "witch",
@@ -1405,10 +1297,9 @@
     }
   },
   {
-    "id": "apostle_109",
+    "id": "pira",
     "name": "피라",
     "aliases": [],
-    "image": "/assets/characters/109.webp",
     "attributes": {
       "personality": "mad",
       "race": "dragon",
@@ -1418,10 +1309,9 @@
     }
   },
   {
-    "id": "apostle_110",
+    "id": "picora",
     "name": "피코라",
     "aliases": [],
-    "image": "/assets/characters/110.webp",
     "attributes": {
       "personality": "composed",
       "race": "witch",
@@ -1431,10 +1321,9 @@
     }
   },
   {
-    "id": "apostle_111",
+    "id": "heidi",
     "name": "하이디",
     "aliases": [],
-    "image": "/assets/characters/111.webp",
     "attributes": {
       "personality": "mad",
       "race": "elf",
@@ -1444,10 +1333,9 @@
     }
   },
   {
-    "id": "apostle_112",
+    "id": "haley",
     "name": "헤일리",
     "aliases": [],
-    "image": "/assets/characters/112.webp",
     "attributes": {
       "personality": "innocent",
       "race": "elf",
@@ -1457,10 +1345,9 @@
     }
   },
   {
-    "id": "apostle_113",
+    "id": "haley_sane",
     "name": "헤일리(멀쩡)",
     "aliases": [],
-    "image": "/assets/characters/113.webp",
     "attributes": {
       "personality": "mad",
       "race": "elf",
@@ -1470,10 +1357,9 @@
     }
   },
   {
-    "id": "apostle_114",
+    "id": "hilde",
     "name": "힐데",
     "aliases": [],
-    "image": "/assets/characters/114.webp",
     "attributes": {
       "personality": "depressed",
       "race": "elf",
@@ -1483,10 +1369,9 @@
     }
   },
   {
-    "id": "apostle_115",
+    "id": "layze",
     "name": "레이지",
     "aliases": [],
-    "image": "/assets/characters/115.webp",
     "attributes": {
       "personality": "composed",
       "race": "elf",
@@ -1496,10 +1381,9 @@
     }
   },
   {
-    "id": "apostle_116",
+    "id": "lethe",
     "name": "레테",
     "aliases": [],
-    "image": "/assets/characters/116.webp",
     "attributes": {
       "personality": "composed",
       "race": "phantom",
@@ -1509,10 +1393,9 @@
     }
   },
   {
-    "id": "apostle_117",
+    "id": "marie",
     "name": "마리",
     "aliases": [],
-    "image": "/assets/characters/117.webp",
     "attributes": {
       "personality": "vivacious",
       "race": "sprite",
@@ -1522,10 +1405,9 @@
     }
   },
   {
-    "id": "apostle_118",
+    "id": "maestromk2",
     "name": "마에스트로 2호",
     "aliases": [],
-    "image": "/assets/characters/118.webp",
     "attributes": {
       "personality": "mad",
       "race": "elf",
@@ -1535,10 +1417,9 @@
     }
   },
   {
-    "id": "apostle_119",
+    "id": "bana",
     "name": "바나",
     "aliases": [],
-    "image": "/assets/characters/119.webp",
     "attributes": {
       "personality": "vivacious",
       "race": "werebeast",
@@ -1548,10 +1429,9 @@
     }
   },
   {
-    "id": "apostle_120",
+    "id": "barie",
     "name": "바리에",
     "aliases": [],
-    "image": "/assets/characters/120.webp",
     "attributes": {
       "personality": "depressed",
       "race": "witch",
@@ -1561,10 +1441,9 @@
     }
   },
   {
-    "id": "apostle_121",
+    "id": "bigwood",
     "name": "빅우드",
     "aliases": [],
-    "image": "/assets/characters/121.webp",
     "attributes": {
       "personality": "innocent",
       "race": "elemental",
@@ -1574,10 +1453,9 @@
     }
   },
   {
-    "id": "apostle_122",
+    "id": "sari",
     "name": "사리",
     "aliases": [],
-    "image": "/assets/characters/122.webp",
     "attributes": {
       "personality": "innocent",
       "race": "phantom",
@@ -1587,10 +1465,9 @@
     }
   },
   {
-    "id": "apostle_123",
+    "id": "allet",
     "name": "알레트",
     "aliases": [],
-    "image": "/assets/characters/123.webp",
     "attributes": {
       "personality": "innocent",
       "race": "elf",
@@ -1600,10 +1477,9 @@
     }
   },
   {
-    "id": "apostle_124",
+    "id": "espi",
     "name": "에스피",
     "aliases": [],
-    "image": "/assets/characters/124.webp",
     "attributes": {
       "personality": "composed",
       "race": "phantom",
@@ -1613,10 +1489,9 @@
     }
   },
   {
-    "id": "apostle_125",
+    "id": "yumimi",
     "name": "유미미",
     "aliases": [],
-    "image": "/assets/characters/125.webp",
     "attributes": {
       "personality": "mad",
       "race": "werebeast",
@@ -1626,10 +1501,9 @@
     }
   },
   {
-    "id": "apostle_126",
+    "id": "jubee",
     "name": "쥬비",
     "aliases": [],
-    "image": "/assets/characters/126.webp",
     "attributes": {
       "personality": "vivacious",
       "race": "elemental",
@@ -1639,10 +1513,9 @@
     }
   },
   {
-    "id": "apostle_127",
+    "id": "chopi",
     "name": "쵸피",
     "aliases": [],
-    "image": "/assets/characters/127.webp",
     "attributes": {
       "personality": "depressed",
       "race": "werebeast",
@@ -1652,10 +1525,9 @@
     }
   },
   {
-    "id": "apostle_128",
+    "id": "carren",
     "name": "카렌",
     "aliases": [],
-    "image": "/assets/characters/128.webp",
     "attributes": {
       "personality": "vivacious",
       "race": "sprite",
@@ -1665,10 +1537,9 @@
     }
   },
   {
-    "id": "apostle_129",
+    "id": "canta",
     "name": "칸타",
     "aliases": [],
-    "image": "/assets/characters/129.webp",
     "attributes": {
       "personality": "composed",
       "race": "sprite",
@@ -1678,10 +1549,9 @@
     }
   },
   {
-    "id": "apostle_130",
+    "id": "taida",
     "name": "타이다",
     "aliases": [],
-    "image": "/assets/characters/130.webp",
     "attributes": {
       "personality": "vivacious",
       "race": "elf",
@@ -1691,10 +1561,9 @@
     }
   },
   {
-    "id": "apostle_131",
+    "id": "festa",
     "name": "페스타",
     "aliases": [],
-    "image": "/assets/characters/131.webp",
     "attributes": {
       "personality": "depressed",
       "race": "elf",
@@ -1704,10 +1573,9 @@
     }
   },
   {
-    "id": "apostle_132",
+    "id": "maison",
     "name": "메죵",
     "aliases": [],
-    "image": "/assets/characters/132.webp",
     "attributes": {
       "personality": "mad",
       "race": "phantom",
@@ -1717,10 +1585,9 @@
     }
   },
   {
-    "id": "apostle_133",
+    "id": "mynx",
     "name": "밍스",
     "aliases": [],
-    "image": "/assets/characters/133.webp",
     "attributes": {
       "personality": "vivacious",
       "race": "werebeast",
@@ -1730,10 +1597,9 @@
     }
   },
   {
-    "id": "apostle_134",
+    "id": "veroo",
     "name": "베루",
     "aliases": [],
-    "image": "/assets/characters/134.webp",
     "attributes": {
       "personality": "depressed",
       "race": "phantom",
@@ -1743,10 +1609,9 @@
     }
   },
   {
-    "id": "apostle_135",
+    "id": "kyuri",
     "name": "큐이",
     "aliases": [],
-    "image": "/assets/characters/135.webp",
     "attributes": {
       "personality": "innocent",
       "race": "sprite",
@@ -1756,10 +1621,9 @@
     }
   },
   {
-    "id": "apostle_136",
+    "id": "patula",
     "name": "파트라",
     "aliases": [],
-    "image": "/assets/characters/136.webp",
     "attributes": {
       "personality": "composed",
       "race": "sprite",
@@ -1769,10 +1633,9 @@
     }
   },
   {
-    "id": "apostle_137",
+    "id": "dudu",
     "name": "두두",
     "aliases": [],
-    "image": "/assets/characters/137.webp",
     "attributes": {
       "personality": "vivacious",
       "race": "dragon",
@@ -1782,10 +1645,9 @@
     }
   },
   {
-    "id": "apostle_138",
+    "id": "iris",
     "name": "아이리스",
     "aliases": [],
-    "image": "/assets/characters/138.webp",
     "attributes": {
       "personality": "innocent",
       "race": "elf",
@@ -1795,10 +1657,9 @@
     }
   },
   {
-    "id": "apostle_139",
+    "id": "murphy",
     "name": "머피",
     "aliases": [],
-    "image": "/assets/characters/139.webp",
     "attributes": {
       "personality": "depressed",
       "race": "witch",
@@ -1808,10 +1669,9 @@
     }
   },
   {
-    "id": "apostle_140",
+    "id": "crepe_tasteful",
     "name": "크레페(맛들림)",
     "aliases": [],
-    "image": "/assets/characters/140.webp",
     "attributes": {
       "personality": "mad",
       "race": "mystic",

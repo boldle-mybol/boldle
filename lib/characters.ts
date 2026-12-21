@@ -2,6 +2,7 @@ import "server-only";
 import raw from "@/data/characters.json";
 import type { Attributes } from "@/types/game";
 
+// ID 마이그레이션이 완료된 뒤에는 이 파일의 마이그레이션 전용 코드와 호환 코드를 모두 삭제한다.
 export type Character = { id: string; name: string; aliases: string[]; image?: string; attributes: Attributes };
 
 const KEYS: (keyof Attributes)[] = ["personality", "race", "role", "position", "attackType"];
@@ -27,7 +28,7 @@ export function search(q: string, limit = 8) {
   const n = norm(q);
   if (!n) return [];
   return characters
-    .filter((c) => [c.name, ...c.aliases].some((s) => norm(s).includes(n)))
+    .filter((c) => [c.name /*, ...c.aliases */].some((s) => norm(s).includes(n)))
     .slice(0, limit)
     .map(({ id, name, aliases }) => ({ id, name, aliases }));
 }

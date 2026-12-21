@@ -2,5 +2,5 @@ node_modules
 .next
 .env*.local
 next-env.d.ts
-명세서.md
+daily-answers.json
 .DS_Store
