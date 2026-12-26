@@ -287,9 +287,6 @@ export default function Home() {
           <p className="text-center">
             남은 추측 <b className="font-display text-2xl">{left}</b> / {today.maxGuesses}
           </p>
-          <p className="text-center">
-            2026년 12월 21일부터 추측 횟수가 6회로 변경됐어요.
-          </p>
           <CharacterSearch guessedIds={game.guesses.map((g) => g.id)} disabled={over} busy={busy} onSubmit={submit} />
           <p className="h-5 text-center text-sm text-pink" role="alert">{message}</p>
           <GuessHistory guesses={game.guesses} />
