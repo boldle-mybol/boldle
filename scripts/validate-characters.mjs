@@ -39,7 +39,7 @@ for (const [i, row] of rows.entries()) {
   }
 }
 
-const required = read("tmp/id-migration.json").map(([, id]) => id);
+const required = [];
 if (fs.existsSync("data/daily-answers.json")) {
   required.push(...Object.values(read("data/daily-answers.json")));
 }

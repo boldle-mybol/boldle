@@ -1,7 +1,6 @@
 // 날짜별 정답 생성 (append-only)
 // 사용법: node scripts/generate-answers.mjs [오늘부터 몇 일 치까지 채울지, 기본 90]
 // - 이미 기록된 날짜는 절대 수정하지 않고, 마지막 날짜 이후만 추가한다.
-//   단, ID 마이그레이션이 필요한 기존 기록은 신 ID로 변환한다.
 // - 한 바퀴(모든 캐릭터)를 다 쓰기 전에는 같은 캐릭터가 반복되지 않고, 연속 정답도 나오지 않는다.
 // - 새 캐릭터를 추가한 뒤 다시 실행하면, 이미 기록된 날짜는 그대로 두고 이후 날짜부터 새 캐릭터가 섞인다.
 import fs from "node:fs";
@@ -10,7 +9,6 @@ import { randomInt } from "node:crypto";
 const DAYS = Number(process.argv[2] ?? 90);
 const KEYS = ["personality", "race", "role", "position", "attackType"];
 const FILE = "data/daily-answers.json";
-const MIGRATION_FILE = "tmp/id-migration.json";
 const DAY = 86_400_000;
 
 const chars = JSON.parse(fs.readFileSync("data/characters.json", "utf8")).filter(
@@ -19,34 +17,7 @@ const chars = JSON.parse(fs.readFileSync("data/characters.json", "utf8")).filter
 const ids = [...new Set(chars.map((c) => c.id))].sort();
 if (ids.length === 0) throw new Error("유효한 캐릭터가 없습니다.");
 
-// ID 마이그레이션이 완료된 뒤에는 아래 매핑 코드와 tmp/id-migration.json을 모두 삭제한다.
-const migrationRows = JSON.parse(fs.readFileSync(MIGRATION_FILE, "utf8"));
-if (!Array.isArray(migrationRows)) throw new Error("id-migration.json의 루트는 배열이어야 합니다.");
-
-const idMigration = new Map();
-const newIds = new Set();
-for (const row of migrationRows) {
-  if (
-    !Array.isArray(row) ||
-    row.length !== 2 ||
-    typeof row[0] !== "string" ||
-    typeof row[1] !== "string"
-  ) throw new Error("id-migration.json의 각 원소는 길이 2의 문자열 배열이어야 합니다.");
-
-  const [oldId, newId] = row;
-  if (!oldId) throw new Error("id-migration.json의 구 ID는 비어 있을 수 없습니다.");
-  if (idMigration.has(oldId)) throw new Error(`id-migration.json에 중복된 구 ID가 있습니다: ${oldId}`);
-  if (!newId) continue;
-  if (newIds.has(newId)) throw new Error(`id-migration.json에 중복된 새 ID가 있습니다: ${newId}`);
-  idMigration.set(oldId, newId);
-  newIds.add(newId);
-}
-
 const answers = fs.existsSync(FILE) ? JSON.parse(fs.readFileSync(FILE, "utf8")) : {};
-for (const date of Object.keys(answers)) {
-  const id = answers[date];
-  if (typeof id === "string") answers[date] = idMigration.get(id) ?? id;
-}
 
 const dates = Object.keys(answers).sort();
 for (const d of dates) if (!ids.includes(answers[d])) console.warn(`경고: ${d} → "${answers[d]}" 는 유효한 캐릭터가 아닙니다.`);

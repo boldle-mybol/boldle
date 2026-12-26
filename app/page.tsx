@@ -5,7 +5,7 @@ import GuessHistory from "@/components/GuessHistory";
 import GameResult from "@/components/GameResult";
 import RoomLobby from "@/components/RoomLobby";
 import { formatKorean } from "@/lib/date-format";
-import { createPracticeRoundId, loadGame, loadPracticeGame, loadRoomGame, migrateStoredIds, saveGame, savePracticeGame, saveRoomGame } from "@/lib/storage";
+import { createPracticeRoundId, loadGame, loadPracticeGame, loadRoomGame, saveGame, savePracticeGame, saveRoomGame } from "@/lib/storage";
 import type { GameMode, GuessResponse, RoomInfo, SavedGame, SearchResult, TodayInfo } from "@/types/game";
 
 const ERRORS: Record<string, string> = {
@@ -67,7 +67,6 @@ export default function Home() {
   }, [mode]);
 
   useEffect(() => {
-    migrateStoredIds();
     init();
     const onVisible = () => document.visibilityState === "visible" && init(mode); // 자정 이후 복귀 시 새 게임
     document.addEventListener("visibilitychange", onVisible);
