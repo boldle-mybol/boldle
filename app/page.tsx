@@ -5,7 +5,7 @@ import GuessHistory from "@/components/GuessHistory";
 import GameResult from "@/components/GameResult";
 import RoomLobby from "@/components/RoomLobby";
 import { formatKorean } from "@/lib/date-format";
-import { createPracticeRoundId, loadGame, loadPracticeGame, loadRoomGame, migrateStoredIds, saveGame, savePracticeGame, saveRoomGame } from "@/lib/storage";
+import { createPracticeRoundId, loadGame, loadPracticeGame, loadRoomGame, saveGame, savePracticeGame, saveRoomGame } from "@/lib/storage";
 import type { GameMode, GuessResponse, RoomInfo, SavedGame, SearchResult, TodayInfo } from "@/types/game";
 
 const ERRORS: Record<string, string> = {
@@ -67,7 +67,6 @@ export default function Home() {
   }, [mode]);
 
   useEffect(() => {
-    migrateStoredIds();
     init();
     const onVisible = () => document.visibilityState === "visible" && init(mode); // 자정 이후 복귀 시 새 게임
     document.addEventListener("visibilitychange", onVisible);
@@ -287,9 +286,6 @@ export default function Home() {
         <div className="space-y-5">
           <p className="text-center">
             남은 추측 <b className="font-display text-2xl">{left}</b> / {today.maxGuesses}
-          </p>
-          <p className="text-center">
-            2026년 12월 21일부터 추측 횟수가 6회로 변경됐어요.
           </p>
           <CharacterSearch guessedIds={game.guesses.map((g) => g.id)} disabled={over} busy={busy} onSubmit={submit} />
           <p className="h-5 text-center text-sm text-pink" role="alert">{message}</p>
