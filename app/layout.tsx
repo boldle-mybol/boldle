@@ -8,7 +8,7 @@ const body = Gowun_Dodum({ weight: "400", preload: false, variable: "--font-body
 
 const title = "Boldle";
 const description = "트릭컬 리바이브 일일 사도 추리 게임";
-const image = { url: "/boldle.png?v=2", width: 1200, height: 630, alt: "Boldle 사도 속성 맞추기" };
+const image = { url: "https://raw.githubusercontent.com/boldle-mybol/boldle/main/public/boldle.png", width: 1200, height: 630, alt: "Boldle 사도 속성 맞추기" };
 const host = process.env.VERCEL_PROJECT_PRODUCTION_URL || process.env.VERCEL_URL;
 
 export const metadata: Metadata = {
